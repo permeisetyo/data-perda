@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "versi": 2026122403,
+  "versi": 2026122404,
   "tanggal": "2026-12-24",
   "daerah": [
     {
@@ -266,8 +266,8 @@
       "tarif": 5,
       "tarif_waris": 0,
       "hibah_wasiat_tersendiri": false,
-      "status": "cek",
-      "catatan": "Waris dan hibah wasiat 0% untuk keluarga sedarah lurus satu derajat dan suami atau istri. Kerabat lain 0,001%, belum dihitung di sini. Diubah Perda 2/2025 (29 Juli 2025), naskahnya belum terbaca."
+      "status": "ok",
+      "catatan": "Waris dan hibah wasiat 0% untuk keluarga sedarah lurus satu derajat dan suami atau istri. Kerabat lain 0,001%, belum dihitung di sini. Diubah Perda 2/2025 (29 Juli 2025). NPOPTKP dan tarif BPHTB tidak ikut diubah."
     },
     {
       "id": "balikpapan",
