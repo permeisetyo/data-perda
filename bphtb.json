@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "versi": 2026122501,
+  "versi": 2026122502,
   "tanggal": "2026-12-25",
   "daerah": [
     {
@@ -352,6 +352,20 @@
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
       "catatan": "Perda perubahan tidak ditemukan per 25 Desember 2026."
+    },
+    {
+      "id": "padangpanjang",
+      "nama": "Kota Padang Panjang",
+      "kata": "padang panjang silaing bukit surungan",
+      "perda": "Perda 1/2024",
+      "pasal": "Pasal 12, 13",
+      "npoptkp": 80000000,
+      "npoptkp_waris": 400000000,
+      "tarif": 5,
+      "tarif_waris": null,
+      "hibah_wasiat_tersendiri": false,
+      "status": "ok",
+      "catatan": "Perubahan perda baru direncanakan untuk 2027 (Propemperda, Oktober 2026)."
     }
   ]
 }
