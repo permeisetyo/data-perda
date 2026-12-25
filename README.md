@@ -39,6 +39,8 @@ Bila terlanjur salah, betulkan angkanya lalu naikkan `versi` lagi.
 
 Daerah baru cukup ditambahkan sebagai entri baru.
 
+**Menarik daerah.** Bila perda suatu daerah berubah dan angka barunya belum terbaca, hapus entrinya lalu naikkan `versi`. Daerah itu keluar dari daftar aplikasi, dan pengguna yang sedang memakainya diarahkan mengisi sendiri. DKI Jakarta tidak bisa ditarik karena menjadi pilihan awal aplikasi.
+
 ## Pengaman di aplikasi
 
 Seluruh file ditolak, dan data lama tetap dipakai, bila ada satu saja:

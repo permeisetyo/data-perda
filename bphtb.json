@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "versi": 2026122404,
-  "tanggal": "2026-12-24",
+  "versi": 2026122501,
+  "tanggal": "2026-12-25",
   "daerah": [
     {
       "id": "jakarta",
@@ -15,7 +15,7 @@
       "tarif_waris": null,
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
-      "catatan": "NPOPTKP Rp250 juta untuk perolehan hak pertama dan Rp1 miliar untuk waris atau hibah wasiat keluarga."
+      "catatan": "NPOPTKP Rp250 juta untuk perolehan hak pertama dan Rp1 miliar untuk waris atau hibah wasiat keluarga. Perda perubahan tidak ditemukan per 24 Desember 2026."
     },
     {
       "id": "surabaya",
@@ -71,7 +71,7 @@
       "tarif_waris": null,
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
-      "catatan": ""
+      "catatan": "Perda perubahan tidak ditemukan per 24 Desember 2026."
     },
     {
       "id": "depok",
@@ -113,7 +113,7 @@
       "tarif_waris": null,
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
-      "catatan": ""
+      "catatan": "Perda perubahan tidak ditemukan per 24 Desember 2026."
     },
     {
       "id": "semarang",
@@ -141,7 +141,7 @@
       "tarif_waris": null,
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
-      "catatan": ""
+      "catatan": "Perda perubahan tidak ditemukan per 24 Desember 2026."
     },
     {
       "id": "padang",
@@ -253,7 +253,7 @@
       "tarif_waris": null,
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
-      "catatan": ""
+      "catatan": "Perda perubahan tidak ditemukan per 24 Desember 2026."
     },
     {
       "id": "denpasar",
@@ -282,6 +282,76 @@
       "hibah_wasiat_tersendiri": false,
       "status": "ok",
       "catatan": "Diubah Perda 4/2025 (13 Juni 2025). NPOPTKP dan tarif BPHTB tidak ikut diubah."
+    },
+    {
+      "id": "bukittinggi",
+      "nama": "Kota Bukittinggi",
+      "kata": "bukittinggi bkt guguk panjang mandiangin birugo",
+      "perda": "Perda 8/2023",
+      "pasal": "Pasal 13, 14",
+      "npoptkp": 80000000,
+      "npoptkp_waris": 300000000,
+      "tarif": 5,
+      "tarif_waris": null,
+      "hibah_wasiat_tersendiri": false,
+      "status": "ok",
+      "catatan": "Diubah Perda 4/2026. NPOPTKP dan tarif BPHTB tidak ikut diubah."
+    },
+    {
+      "id": "tanahdatar",
+      "nama": "Kabupaten Tanah Datar",
+      "kata": "tanah datar batusangkar lima kaum rambatan",
+      "perda": "Perda 1/2024",
+      "pasal": "Pasal 12, 13",
+      "npoptkp": 80000000,
+      "npoptkp_waris": 300000000,
+      "tarif": 5,
+      "tarif_waris": null,
+      "hibah_wasiat_tersendiri": false,
+      "status": "ok",
+      "catatan": "Waris tanah ulayat punya NPOPTKP tersendiri Rp700 juta, belum dihitung di sini. Diubah Perda 4/2026 (17 April 2026). Angka di atas sudah sesuai perubahannya."
+    },
+    {
+      "id": "limapuluhkota",
+      "nama": "Kabupaten Lima Puluh Kota",
+      "kata": "lima puluh 50 sarilamak harau",
+      "perda": "Perda 2/2024",
+      "pasal": "Pasal 12, 13",
+      "npoptkp": 80000000,
+      "npoptkp_waris": 300000000,
+      "tarif": 5,
+      "tarif_waris": null,
+      "hibah_wasiat_tersendiri": false,
+      "status": "ok",
+      "catatan": "Waris tanah ulayat punya NPOPTKP tersendiri Rp400 juta, belum dihitung di sini. Diubah Perda 1/2026 (11 September 2026). Angka di atas sudah sesuai perubahannya."
+    },
+    {
+      "id": "bandarlampung",
+      "nama": "Kota Bandar Lampung",
+      "kata": "bandar lampung bdl tanjung karang teluk betung kedaton",
+      "perda": "Perda 1/2024",
+      "pasal": "Pasal 12, 13",
+      "npoptkp": 80000000,
+      "npoptkp_waris": 300000000,
+      "tarif": 5,
+      "tarif_waris": null,
+      "hibah_wasiat_tersendiri": false,
+      "status": "ok",
+      "catatan": "Diubah Perda 1/2026 (28 Juli 2026). NPOPTKP dan tarif BPHTB tidak ikut diubah."
+    },
+    {
+      "id": "manado",
+      "nama": "Kota Manado",
+      "kata": "manado mdo malalayang wenang",
+      "perda": "Perda 1/2024",
+      "pasal": "Pasal 12, 13",
+      "npoptkp": 80000000,
+      "npoptkp_waris": 300000000,
+      "tarif": 5,
+      "tarif_waris": null,
+      "hibah_wasiat_tersendiri": false,
+      "status": "ok",
+      "catatan": "Perda perubahan tidak ditemukan per 25 Desember 2026."
     }
   ]
 }
