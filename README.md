@@ -36,6 +36,7 @@ Bila terlanjur salah, betulkan angkanya lalu naikkan `versi` lagi.
 | `hibah_wasiat_tersendiri` | `true` bila hibah wasiat tidak ikut tarif khusus waris |
 | `status` | `ok` = terbaca dari perda, `cek` = perlu dicek ulang |
 | `catatan` | Catatan singkat, boleh kosong (`""`) |
+| `sumber` | Alamat situs JDIH resmi tanpa `https://`, harus berakhiran `.go.id`, misalnya `jdih.padang.go.id` |
 
 Daerah baru cukup ditambahkan sebagai entri baru.
 
